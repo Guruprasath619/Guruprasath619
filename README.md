@@ -1,6 +1,6 @@
 <div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4B0082,50:6A0DAD,100:8A2BE2&text=Guruprasath%20N&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>AI Security Engineer • Cybersecurity Analyst • AI Automation Builder
 
-""Typing SVG" (https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=AI+Security+Engineer;Cybersecurity+Analyst;Threat+Intelligence+Practitioner;OSINT+Researcher;Golang+%7C+Python+Developer;Building+AI-Powered+Security+Tools)" (https://git.io/typing-svg)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=900&lines=AI+Security+Engineer;Cybersecurity+Analyst;Threat+Intelligence+Practitioner;OSINT+Researcher;Golang+%7C+Python+Developer;Building+AI-Powered+Security+Tools)
 
 <p align="center">
 <img src="https://img.shields.io/badge/BCA-Graduate-blueviolet?style=for-the-badge"/>
@@ -15,7 +15,8 @@
 </a><a href="https://github.com/Guruprasath619">
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
 </a>
-</p>https://komarev.com/ghpvc/?username=Guruprasath619&style=for-the-badge&color=blueviolet
+</p>
+<img src="https://komarev.com/ghpvc/?username=Guruprasath619&style=for-the-badge&color=blueviolet"/>
 
 </div>---
 
@@ -60,6 +61,7 @@ Languages
 AI / ML Expertise
 
 Domain| Proficiency| Details
+---|---|---
 Prompt Engineering| Advanced| Multi-model prompting
 Agentic AI| Intermediate| Autonomous workflows
 AI Automation| Advanced| Workflow orchestration
@@ -75,6 +77,7 @@ Featured Projects
 <summary><b>Port Scanner Chrome Extension</b></summary>Enterprise-style browser-based network reconnaissance platform built using Golang and Chrome Extension APIs.
 
 Category| Details
+---|---
 Stack| Golang
 Scale| Concurrent scanning
 Security| Authorized testing
